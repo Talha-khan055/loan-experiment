@@ -1,0 +1,2 @@
+total_customers,average_loan_amount,treatment_customers,control_customers,successful_outcomes,unsuccessful_outcomes
+500,5628.79,241,259,274,226

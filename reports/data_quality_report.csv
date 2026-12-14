@@ -1,0 +1,8 @@
+check,status,details
+Required columns,PASS,All required columns are present.
+Missing values,PASS,Found 0 missing values.
+Duplicate customer IDs,PASS,Found 0 duplicate customer IDs.
+Loan amount range,PASS,Found 0 negative or invalid loan amounts.
+Outcome values,PASS,Found 0 invalid outcome values.
+Treatment values,PASS,Found 0 invalid treatment values.
+Treatment/control balance,PASS,"Control: 259, Treatment: 241. Balance ratio: 0.93."
