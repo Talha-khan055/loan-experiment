@@ -1,0 +1,42 @@
+{
+    "metric": "Missed instalment rate (outcome = 0)",
+    "effect_definition": "Treatment rate minus control rate",
+    "statistical_test": "Chi-square test of independence",
+    "confidence_interval_method": "Newcombe-Wilson 95% confidence interval",
+    "main_analysis": {
+        "records": 500,
+        "treatment_group": {
+            "customers": 241,
+            "event_count": 60,
+            "event_rate": 0.24896265560165975
+        },
+        "control_group": {
+            "customers": 259,
+            "event_count": 166,
+            "event_rate": 0.640926640926641
+        },
+        "effect_size": -0.3919639853249812,
+        "effect_percentage_points": -39.19639853249812,
+        "confidence_interval_95": {
+            "lower": -0.46726354022805616,
+            "upper": -0.308275402782127
+        },
+        "p_value": 1.3737563338768427e-18
+    },
+    "sensitivity_check": {
+        "outlier_check": {
+            "method": "Exclude loan amount outliers using the 1.5 x IQR rule",
+            "records_removed": 0,
+            "records_remaining": 500,
+            "effect_percentage_points": -39.19639853249812,
+            "p_value": 1.3737563338768427e-18,
+            "change_in_effect_percentage_points": 0.0
+        },
+        "alternative_metric_check": {
+            "method": "Compare successful instalment rate (outcome = 1)",
+            "effect_percentage_points": 39.196398532498115,
+            "p_value": 1.3737563338768427e-18,
+            "change_in_effect_percentage_points": 78.39279706499624
+        }
+    }
+}

@@ -128,3 +128,42 @@ loan-experiment/
 ├── README.md
 └── generate_data.py
 ```
+## A/B Test Analysis
+
+### Method
+The A/B test compares missed instalment rates between the treatment group and control group. A missed instalment is defined as `outcome = 0`.
+
+The analysis calculates:
+- Treatment and control missed instalment rates.
+- Effect size (treatment rate minus control rate).
+- 95% confidence interval using the Newcombe-Wilson method.
+- P-value using the chi-square test.
+
+### Results
+- Treatment missed rate: 24.90%
+- Control missed rate: 64.09%
+- Effect size: -39.20 percentage points.
+- 95% confidence interval: -46.73 to -30.83 percentage points.
+- P-value: less than 0.0001.
+
+### Sensitivity Checks
+
+Two sensitivity checks were performed:
+
+1. **Outlier check:** Loan amount outliers were excluded using the 1.5 × IQR rule. No records were removed, so the effect size remained -39.20 percentage points and the p-value remained unchanged.
+
+2. **Alternative metric:** Successful instalment rates (`outcome = 1`) were compared instead of missed instalment rates. The effect changed to +39.20 percentage points because successful and missed instalments are complementary outcomes.
+
+### Output
+
+The main analysis and sensitivity results are saved in `reports/ab_test_results.json` for the dashboard to load.
+
+### How to Run
+
+```bash
+python scripts/ab_test.py
+```
+### How to Run
+```bash
+python scripts/ab_test.py
+```
